@@ -1,1 +1,0 @@
-![XGen logo](https://imageshack.com/i/pnFjNY6Mp)
