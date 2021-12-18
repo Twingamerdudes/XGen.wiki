@@ -11,6 +11,8 @@ So here is how to do a beat event:
 Ex. 1 drain = 0.02
 This will set the drain effect to 0.02.
 
+**Beat events only work in the source (that means, you have to compile the source with the beat events in it for it to work)**
+
 Here are all of the commands:
  ```
  drain = (value) - Sets the drain effect to a value
