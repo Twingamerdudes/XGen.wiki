@@ -19,7 +19,7 @@ Here are all of the commands:
 
  health -= (value) - Subtracts the health
 
- health += - Adds to the health
+ health += (value) - Adds to the health
 
  healthcheck - Sets healthcheck to true
 
@@ -28,5 +28,7 @@ Here are all of the commands:
  hideArrows - Hides the arrows
 
  showArrows - Shows the arrows
+
+ bf.die - Kills the player
 ```
 Well, that's it, you just created your first beat event(I think, could be your 1000th try).
