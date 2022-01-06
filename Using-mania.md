@@ -10,3 +10,5 @@ Go to the song tab.
 Then go to maina and change it (This will reset the chart)
 
 Now chart the song and test it out!
+
+You just added 5k, good job.
